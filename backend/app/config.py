@@ -32,7 +32,12 @@ class Settings(BaseSettings):
 
     @property
     def effective_database_url(self) -> str:
-        url = (self.database_url or "").strip()
+        url = (
+            self.database_url
+            or os.environ.get("POSTGRES_URL", "")
+            or os.environ.get("POSTGRES_PRISMA_URL", "")
+            or ""
+        ).strip()
         if not url:
             if os.environ.get("VERCEL"):
                 return "sqlite:////tmp/mb_solar_discover.db"
