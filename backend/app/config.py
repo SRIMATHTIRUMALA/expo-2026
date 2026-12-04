@@ -1,3 +1,4 @@
+import os
 from functools import lru_cache
 from typing import List
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -33,6 +34,8 @@ class Settings(BaseSettings):
     def effective_database_url(self) -> str:
         url = (self.database_url or "").strip()
         if not url:
+            if os.environ.get("VERCEL"):
+                return "sqlite:////tmp/mb_solar_discover.db"
             return "sqlite:///./mb_solar_discover.db"
         if url.startswith("postgres://"):
             return url.replace("postgres://", "postgresql+psycopg://", 1)
