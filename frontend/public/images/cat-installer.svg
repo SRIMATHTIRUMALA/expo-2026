@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="skyInst" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="50%" stop-color="#0C2A3E"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <radialGradient id="sunrise" cx="150" cy="120" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="roofArray" x1="120" y1="240" x2="680" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2E4C"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#skyInst)"/>
+  <circle cx="150" cy="120" r="240" fill="url(#sunrise)"/>
+  <circle cx="150" cy="120" r="46" fill="#FBBF24" fill-opacity="0.85"/>
+  <!-- Distant Horizon -->
+  <path d="M0 320Q220 275 440 315T800 295V500H0V320Z" fill="#071B2E"/>
+  <!-- Commercial Rooftop Deck -->
+  <polygon points="40,410 760,340 800,500 0,500" fill="#0B2239" stroke="#1E3A5F" stroke-width="2"/>
+  <!-- Solar Panel Rows -->
+  <g>
+    <polygon points="85,375 315,280 410,335 160,435" fill="url(#roofArray)" stroke="#34D399" stroke-width="2.5"/>
+    <line x1="145" y1="350" x2="225" y2="410" stroke="#A7F3D0" stroke-opacity="0.4" stroke-width="1.5"/>
+    <line x1="210" y1="322" x2="295" y2="380" stroke="#A7F3D0" stroke-opacity="0.4" stroke-width="1.5"/>
+    <line x1="270" y1="298" x2="355" y2="355" stroke="#A7F3D0" stroke-opacity="0.4" stroke-width="1.5"/>
+    <line x1="122" y1="405" x2="362" y2="307" stroke="#FDE047" stroke-opacity="0.5" stroke-width="1.5"/>
+  </g>
+  <g>
+    <polygon points="365,335 585,250 670,300 440,390" fill="url(#roofArray)" stroke="#34D399" stroke-width="2.5"/>
+    <line x1="425" y1="312" x2="505" y2="364" stroke="#A7F3D0" stroke-opacity="0.4" stroke-width="1.5"/>
+    <line x1="490" y1="286" x2="570" y2="338" stroke="#A7F3D0" stroke-opacity="0.4" stroke-width="1.5"/>
+    <line x1="402" y1="362" x2="628" y2="275" stroke="#FDE047" stroke-opacity="0.5" stroke-width="1.5"/>
+  </g>
+  <!-- Engineer Silhouette with Safety Helmet & Diagnostic Tablet -->
+  <g transform="translate(555, 195)">
+    <!-- Body / Safety Vest -->
+    <path d="M40 72C40 58 55 52 72 52C89 52 104 58 104 72L112 155H32L40 72Z" fill="#F59E0B"/>
+    <rect x="48" y="65" width="48" height="82" rx="6" fill="#0F2744" fill-opacity="0.25"/>
+    <line x1="42" y1="108" x2="102" y2="108" stroke="#FDE047" stroke-width="5"/>
+    <line x1="40" y1="126" x2="104" y2="126" stroke="#FDE047" stroke-width="5"/>
+    <!-- Head & Hardhat -->
+    <circle cx="72" cy="34" r="18" fill="#1E293B"/>
+    <path d="M48 30C48 16 58 6 72 6C86 6 96 16 96 30H48Z" fill="#FBBF24"/>
+    <rect x="44" y="28" width="56" height="6" rx="3" fill="#FDE047"/>
+    <!-- Diagnostic Tablet -->
+    <rect x="10" y="90" width="44" height="32" rx="5" fill="#064E3B" stroke="#10B981" stroke-width="2.5"/>
+    <polyline points="17,110 25,102 33,107 45,96" stroke="#FDE047" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Telemetry Pulse Badge -->
+  <circle cx="600" cy="145" r="24" stroke="#10B981" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="600" cy="145" r="8" fill="#10B981"/>
+</svg>

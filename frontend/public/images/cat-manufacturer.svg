@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="55%" stop-color="#0B243B"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="620" cy="110" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panelSurf" x1="120" y1="240" x2="540" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#06372C"/>
+    </linearGradient>
+    <linearGradient id="goldBeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="620" cy="110" r="240" fill="url(#amberGlow)"/>
+  <!-- Cleanroom Architectural Grid -->
+  <g stroke="#10B981" stroke-opacity="0.16" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="500"/>
+    <line x1="320" y1="0" x2="320" y2="500"/>
+    <line x1="480" y1="0" x2="480" y2="500"/>
+    <line x1="640" y1="0" x2="640" y2="500"/>
+  </g>
+  <!-- Factory Roof Structure -->
+  <path d="M50 160L280 90L510 160H760" stroke="#34D399" stroke-opacity="0.35" stroke-width="3"/>
+  <!-- Conveyor Belt Base -->
+  <rect x="70" y="340" width="660" height="56" rx="14" fill="#0B1E33" stroke="#1E3A5F" stroke-width="2"/>
+  <circle cx="120" cy="368" r="12" fill="#10B981" fill-opacity="0.6"/>
+  <circle cx="260" cy="368" r="12" fill="#10B981" fill-opacity="0.6"/>
+  <circle cx="400" cy="368" r="12" fill="#10B981" fill-opacity="0.6"/>
+  <circle cx="540" cy="368" r="12" fill="#10B981" fill-opacity="0.6"/>
+  <circle cx="680" cy="368" r="12" fill="#10B981" fill-opacity="0.6"/>
+  <!-- Solar Module Being Assembled -->
+  <g transform="translate(150, 215)">
+    <rect x="0" y="0" width="320" height="125" rx="8" fill="url(#panelSurf)" stroke="#FBBF24" stroke-width="3"/>
+    <g stroke="#34D399" stroke-opacity="0.45" stroke-width="1.5">
+      <line x1="64" y1="0" x2="64" y2="125"/>
+      <line x1="128" y1="0" x2="128" y2="125"/>
+      <line x1="192" y1="0" x2="192" y2="125"/>
+      <line x1="256" y1="0" x2="256" y2="125"/>
+      <line x1="0" y1="42" x2="320" y2="42"/>
+      <line x1="0" y1="84" x2="320" y2="84"/>
+    </g>
+    <rect x="18" y="16" width="80" height="6" rx="3" fill="#FDE047" fill-opacity="0.45"/>
+  </g>
+  <!-- Precision Robotic Assembly Arm -->
+  <path d="M610 340V235L515 165L440 205" stroke="#94A3B8" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M610 340V235L515 165L440 205" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="610" cy="235" r="16" fill="#0F2744" stroke="#FBBF24" stroke-width="3"/>
+  <circle cx="515" cy="165" r="14" fill="#0F2744" stroke="#10B981" stroke-width="3"/>
+  <circle cx="440" cy="205" r="10" fill="#FDE047"/>
+  <!-- Laser Calibration Beam -->
+  <line x1="440" y1="215" x2="440" y2="258" stroke="#FDE047" stroke-width="3" stroke-dasharray="4 4"/>
+  <!-- Inverter Hardware Unit -->
+  <rect x="555" y="252" width="110" height="86" rx="10" fill="#0F2744" stroke="#34D399" stroke-width="2.5"/>
+  <rect x="573" y="270" width="74" height="30" rx="5" fill="#064E3B"/>
+  <circle cx="590" cy="318" r="5" fill="#10B981"/>
+  <circle cx="610" cy="318" r="5" fill="#FBBF24"/>
+  <circle cx="630" cy="318" r="5" fill="#38BDF8"/>
+</svg>
