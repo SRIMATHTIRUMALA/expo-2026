@@ -230,7 +230,9 @@ def test_fuzzy_duplicates_pipeline_and_exports(client: TestClient):
 
     csv_res = client.get("/api/admin/export/csv?auto_refine=true", headers=headers)
     assert csv_res.status_code == 200
-    assert "Participant Code" in csv_res.text
+    assert "Full Name" in csv_res.text
+    assert "Mobile / WhatsApp" in csv_res.text
+    assert "91 9876543210" in csv_res.text
 
     # SQLite backup download
     db_bak = client.get("/api/admin/export/sqlite-backup", headers=headers)
