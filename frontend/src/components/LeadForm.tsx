@@ -48,6 +48,7 @@ export function LeadForm({ initialCategory, onBack }: LeadFormProps) {
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
+  const [participantCode, setParticipantCode] = useState<string | null>(null);
 
   const idempotencyKeyRef = useRef<string>(makeIdempotencyKey());
   const isCustomer = category === "Customer";
@@ -119,6 +120,7 @@ export function LeadForm({ initialCategory, onBack }: LeadFormProps) {
         idempotency_key: idempotencyKeyRef.current,
       });
 
+      setParticipantCode(result.participant_code);
       setSuccessMessage(
         result.message || "Thank you! Connecting you to MB Solar Hub..."
       );
@@ -174,6 +176,11 @@ export function LeadForm({ initialCategory, onBack }: LeadFormProps) {
             className="rounded-2xl border border-emerald-400/40 bg-emerald-500/15 p-6 text-center"
           >
             <CheckCircle2 className="mx-auto mb-3 h-12 w-12 text-emerald-300" />
+            {participantCode && (
+              <div className="mx-auto mb-2 inline-flex items-center gap-1.5 rounded-full border border-amber-300/40 bg-amber-400/15 px-3 py-1 font-mono text-xs font-bold text-amber-200">
+                Expo Pass: {participantCode}
+              </div>
+            )}
             <h3 className="font-display text-xl font-bold text-white">
               Connection Confirmed!
             </h3>

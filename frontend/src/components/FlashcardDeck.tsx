@@ -25,6 +25,7 @@ import {
   JourneyCategoryId,
 } from "../data/solarContent";
 import { getWebsiteRedirectHref, trackEvent } from "../services/api";
+import { ConnectionHubVisualizer } from "./ConnectionHubVisualizer";
 
 interface FlashcardDeckProps {
   category: JourneyCategoryId;
@@ -61,12 +62,14 @@ export function FlashcardDeck({
 
   const [flippedIds, setFlippedIds] = useState<Record<string, boolean>>({});
   const [unlockedIds, setUnlockedIds] = useState<string[]>([]);
+  const [activeCardId, setActiveCardId] = useState<string | null>(null);
   const [completedSent, setCompletedSent] = useState(false);
 
   // Reset card states whenever category changes
   useEffect(() => {
     setFlippedIds({});
     setUnlockedIds([]);
+    setActiveCardId(null);
     setCompletedSent(false);
   }, [category]);
 
@@ -88,6 +91,7 @@ export function FlashcardDeck({
   const handleCardTap = (card: FlashcardItem) => {
     const isCurrentlyFlipped = Boolean(flippedIds[card.id]);
     setFlippedIds((prev) => ({ ...prev, [card.id]: !isCurrentlyFlipped }));
+    setActiveCardId(card.id);
 
     const alreadyUnlocked = unlockedIds.includes(card.id);
     if (!alreadyUnlocked) {
@@ -161,6 +165,14 @@ export function FlashcardDeck({
           Tap each card below to unlock insights — or connect with our team whenever you&apos;re ready.
         </p>
       </div>
+
+      {/* Live MB Solar Hub Connection Visualizer */}
+      <ConnectionHubVisualizer
+        category={category}
+        cards={cards}
+        unlockedIds={unlockedIds}
+        activeCardId={activeCardId}
+      />
 
       {/* 4 Personalized Flashcards */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5">

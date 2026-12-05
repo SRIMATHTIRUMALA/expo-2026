@@ -24,6 +24,8 @@ export interface FlashcardItem {
   answerTitle: string;
   answerBody: string;
   benefitTag: string;
+  connectionNode: string;
+  connectionFlow: string;
 }
 
 export const OFFICIAL_WEBSITE_URL = "https://www.mbsolarhub.com/";
@@ -82,6 +84,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Showcase your company and products through a dedicated solar digital platform.",
       benefitTag: "Brand Discovery",
+      connectionNode: "Solar Buyers",
+      connectionFlow: "MB Solar Hub connects your Brand directly to Solar Businesses nationwide.",
     },
     {
       id: "mfr_2",
@@ -91,6 +95,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Present your products and specifications for potential business buyers to discover.",
       benefitTag: "Product Showcase",
+      connectionNode: "Digital Catalogue",
+      connectionFlow: "MB Solar Hub links your Product Specs straight to active B2B Buyers.",
     },
     {
       id: "mfr_3",
@@ -100,6 +106,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Introduce your brand and products to solar vendors and potential buyers.",
       benefitTag: "Ecosystem Network",
+      connectionNode: "Vendor Network",
+      connectionFlow: "MB Solar Hub bridges your Factory to Verified Solar Vendors & Buyers.",
     },
     {
       id: "mfr_4",
@@ -109,6 +117,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Explore manufacturer registration and digital product showcasing opportunities.",
       benefitTag: "Manufacturer Onboarding",
+      connectionNode: "Hub Onboarding",
+      connectionFlow: "MB Solar Hub activates your Manufacturer Digital Showcase.",
     },
   ],
   Vendor: [
@@ -120,6 +130,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Showcase your solar business across your selected service locations.",
       benefitTag: "Local Visibility",
+      connectionNode: "Nearby Customers",
+      connectionFlow: "MB Solar Hub connects your Business directly to Customers in your locations.",
     },
     {
       id: "vnd_2",
@@ -129,6 +141,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Present your business, services, completed projects and experience.",
       benefitTag: "Business Credibility",
+      connectionNode: "Digital Profile",
+      connectionFlow: "MB Solar Hub showcases your Completed Projects to build Buyer Trust.",
     },
     {
       id: "vnd_3",
@@ -138,6 +152,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Explore district-based vendor onboarding and additional service location coverage.",
       benefitTag: "District Expansion",
+      connectionNode: "New Districts",
+      connectionFlow: "MB Solar Hub opens District-Based Discovery across new service areas.",
     },
     {
       id: "vnd_4",
@@ -147,6 +163,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Explore vendor registration and digital business promotion opportunities.",
       benefitTag: "Vendor Network",
+      connectionNode: "Growth Network",
+      connectionFlow: "MB Solar Hub connects you to Manufacturers, Installers & Digital Promotion.",
     },
   ],
   Customer: [
@@ -158,6 +176,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Explore solar vendors providing services in your location.",
       benefitTag: "Nearby Discovery",
+      connectionNode: "Local Vendors",
+      connectionFlow: "MB Solar Hub connects you directly to Solar Vendors serving your area.",
     },
     {
       id: "cst_2",
@@ -167,6 +187,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Evaluate quotation details including equipment, pricing, warranties and services.",
       benefitTag: "Transparent Clarity",
+      connectionNode: "Clear Quotes",
+      connectionFlow: "MB Solar Hub helps you compare Equipment, Warranties & Pricing clearly.",
     },
     {
       id: "cst_3",
@@ -176,6 +198,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Explore solar information, rooftop solar solutions and subsidy guidance.",
       benefitTag: "Solar Guidance",
+      connectionNode: "Subsidy & Savings",
+      connectionFlow: "MB Solar Hub guides you on Rooftop Solutions & Subsidy Information.",
     },
     {
       id: "cst_4",
@@ -185,6 +209,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Discover relevant solar products and services through MB Solar Hub.",
       benefitTag: "Start Your Journey",
+      connectionNode: "Solar Solution",
+      connectionFlow: "MB Solar Hub connects your Home or Business to the right Solar Solution.",
     },
   ],
   "Installer & AMC": [
@@ -196,6 +222,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Showcase your solar installation and technical service capabilities.",
       benefitTag: "Technical Profile",
+      connectionNode: "Skill Showcase",
+      connectionFlow: "MB Solar Hub highlights your Installation Capabilities to the solar market.",
     },
     {
       id: "ins_2",
@@ -205,6 +233,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Present your annual maintenance and solar service offerings.",
       benefitTag: "AMC Offerings",
+      connectionNode: "AMC Services",
+      connectionFlow: "MB Solar Hub connects your Maintenance Offerings to Solar Plant Owners.",
     },
     {
       id: "ins_3",
@@ -214,6 +244,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Introduce your installation and maintenance services to the solar ecosystem.",
       benefitTag: "Ecosystem Reach",
+      connectionNode: "Solar Partners",
+      connectionFlow: "MB Solar Hub links your Technical Team to Vendors & Solar Businesses.",
     },
     {
       id: "ins_4",
@@ -223,6 +255,8 @@ export const FLASHCARDS_BY_CATEGORY: Record<JourneyCategoryId, FlashcardItem[]> 
       answerBody:
         "Explore installer and AMC registration opportunities.",
       benefitTag: "Service Onboarding",
+      connectionNode: "New Opportunities",
+      connectionFlow: "MB Solar Hub opens Installer & AMC Registration Opportunities for you.",
     },
   ],
 };
